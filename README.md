@@ -1,25 +1,18 @@
-# Kanban Project Manager
+# Kanban MVP
 
-## Instructions
+Aplicacion web de gestion de proyectos estilo Kanban.
+Desarrollada en Next.js. 
 
-This is a skeleton project to be the basis for your Kanban project for Week 1 of the Complete AI Coder Course. See the course resources for more.
+Cuenta con interfaz de arrastrar y soltar (Drag and Drop), 5 columnas fijas configurables, y un diseno visual con colores especificos. Incluye modo Glassmorphism interactivo y animaciones fluidas desarrolladas en Vanilla CSS puro. Sin persistencia ni gestion de usuarios.
 
-You should clone this repo within your projects directory with:
+## Ejecucion local
 
-`git clone https://github.com/ed-donner/kanban.git`
+1. Navega al subdirectorio `frontend`.
+2. Instala dependencias con `npm install`.
+3. Inicia la aplicacion local con `npm run dev`.
 
-And then refine the AGENTS.md before using in your Coding Agent of choice.
+## Pruebas
 
-If you don't have git installed, you can [install it here](https://git-scm.com/install/) and you might need to reboot afterwards.
-
-## Contributing your AGENTS.md
-
-If you have suggested AGENTS.md changes that have worked well for you, please contribute them to benefit other students! Follow the instructions linked [here](https://edwarddonner.com/pr) to raise a PR to put it in community_contributions. Name your file something like ED_DONNER_AGENTS.md but with your name..
-
-I can't wait to see your changes.
-
-## Posting your app
-
-When you've successfully built a Kanban app, if you'd like to post about it on LinkedIn and tag me, then I'll weigh in to amplify your success and draw more attention to your achievements.
-
-If you see other students doing this, please weigh in yourself to add your support and encouragement. It's so helpful for the community if we support each other.
+Para ejecutar la suite de pruebas:
+- **Unitarias (Vitest, React Testing Library)**: dentro de `frontend` ejecuta `npm test`.
+- **Integracion (Playwright)**: Ejecutar `npx playwright test`.
